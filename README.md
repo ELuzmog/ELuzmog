@@ -9,11 +9,12 @@ I'm interested in finance, insurance and data, and I've had summer jobs in the f
 | Project | What it does | Built with |
 |---|---|---|
 | [Tournée Futée](https://github.com/ELuzmog/ESILV-A2-PSI-Tournees) | Solves the travelling salesman problem with Little's algorithm | C#, MySQL, MSTest |
+| [Stock Trade Calculator](https://github.com/ELuzmog/GC-EXCH-HGP-Stock-Trade-Calculator) | Shows what a trade would have earned between two dates, across 19 assets | Python, PyQt6 |
 | [Gym manager](https://github.com/ELuzmog/ESILV-A2-CBD-Systeme-de-gestion-pour-une-salle-de-sport) | Handles sign-ups, classes and bookings, with two admin roles | C#, MySQL |
 | [Mots glissés](https://github.com/ELuzmog/ESILV-A2-AlgoPOO-Le-jeu-des-mots-glisses) | Two-player word game where letters fall after each word | C# |
 | [Fort Boyard](https://github.com/ELuzmog/EFREI-P1-Python-Fort-Boyard-Simulator) | Terminal version of the French TV game show | Python |
 
-These are team projects, and each README credits everyone who worked on it. The READMEs are in French.
+The calculator is a solo project. The others were built in teams, and each README credits everyone who worked on it. Those four READMEs are in French.
 
 ## Tools
 
