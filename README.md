@@ -1,8 +1,8 @@
 # Hi, I'm Joseph
 
-I'm an engineering student at ESILV in Paris, class of 2029. I spent a semester studying computer science at Griffith College Dublin. I'm interested in finance, insurance and data.
+I'm an engineering student at ESILV in Paris, class of 2029, and I spent a semester studying computer science at Griffith College Dublin.
 
-I spent two summers at Arval BNP Paribas, first in treasury, then in insurance underwriting. I'm also treasurer of [HydroVinci](https://hydrovinci.fr), the student team that finished 7th out of 21 at the 2026 Monaco Energy Boat Challenge, and I look after its website.
+I'm interested in finance, insurance and data, and I've had summer jobs in the first two.
 
 ## Projects
 
@@ -26,4 +26,4 @@ These are team projects, and each README credits everyone who worked on it. The 
 
 ## Contact
 
-I'm open to internships in finance, engineering or data. You can reach me through [josephpham.fr](https://www.josephpham.fr) or on [LinkedIn](https://www.linkedin.com/in/phamjoseph), in French, English, Spanish or Vietnamese.
+I'm open to internships in finance, engineering or data. You can reach me through [josephpham.fr](https://www.josephpham.fr) or on [LinkedIn](https://www.linkedin.com/in/phamjoseph).
